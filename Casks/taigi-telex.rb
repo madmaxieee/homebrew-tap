@@ -7,7 +7,7 @@ cask "taigi-telex" do
   desc "Taiwanese macOS input method with Telex-style tone keys"
   homepage "https://github.com/madmaxieee/taigi-telex"
 
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   pkg "TaigiTelex-v#{version}.pkg"
 
