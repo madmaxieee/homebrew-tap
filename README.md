@@ -1,6 +1,20 @@
 # homebrew-tap
 
-Third-party Homebrew casks published by madmaxieee.
+Third-party Homebrew formulae and casks published by madmaxieee.
+
+## Loglit
+
+Install Loglit, a syntax highlighter for log streams and files, with:
+
+```sh
+brew install madmaxieee/tap/loglit
+```
+
+Upgrade an existing installation with:
+
+```sh
+brew upgrade loglit
+```
 
 ## Tâi-gí Telex
 
